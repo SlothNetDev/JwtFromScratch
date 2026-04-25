@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "JwtFromScratch", "JwtFromScratch\JwtFromScratch.csproj", "{63947E6C-A39B-4FDB-8803-A86F2AE5DFFA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{63947E6C-A39B-4FDB-8803-A86F2AE5DFFA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{63947E6C-A39B-4FDB-8803-A86F2AE5DFFA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{63947E6C-A39B-4FDB-8803-A86F2AE5DFFA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{63947E6C-A39B-4FDB-8803-A86F2AE5DFFA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

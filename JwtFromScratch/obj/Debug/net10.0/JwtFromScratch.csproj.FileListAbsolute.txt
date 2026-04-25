@@ -1,0 +1,14 @@
+C:\Users\jervi\RiderProjects\JwtFromScratch\JwtFromScratch\bin\Debug\net10.0\JwtFromScratch.exe
+C:\Users\jervi\RiderProjects\JwtFromScratch\JwtFromScratch\bin\Debug\net10.0\JwtFromScratch.deps.json
+C:\Users\jervi\RiderProjects\JwtFromScratch\JwtFromScratch\bin\Debug\net10.0\JwtFromScratch.runtimeconfig.json
+C:\Users\jervi\RiderProjects\JwtFromScratch\JwtFromScratch\bin\Debug\net10.0\JwtFromScratch.dll
+C:\Users\jervi\RiderProjects\JwtFromScratch\JwtFromScratch\bin\Debug\net10.0\JwtFromScratch.pdb
+C:\Users\jervi\RiderProjects\JwtFromScratch\JwtFromScratch\obj\Debug\net10.0\JwtFromScratch.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jervi\RiderProjects\JwtFromScratch\JwtFromScratch\obj\Debug\net10.0\JwtFromScratch.AssemblyInfoInputs.cache
+C:\Users\jervi\RiderProjects\JwtFromScratch\JwtFromScratch\obj\Debug\net10.0\JwtFromScratch.AssemblyInfo.cs
+C:\Users\jervi\RiderProjects\JwtFromScratch\JwtFromScratch\obj\Debug\net10.0\JwtFromScratch.csproj.CoreCompileInputs.cache
+C:\Users\jervi\RiderProjects\JwtFromScratch\JwtFromScratch\obj\Debug\net10.0\JwtFromScratch.dll
+C:\Users\jervi\RiderProjects\JwtFromScratch\JwtFromScratch\obj\Debug\net10.0\refint\JwtFromScratch.dll
+C:\Users\jervi\RiderProjects\JwtFromScratch\JwtFromScratch\obj\Debug\net10.0\JwtFromScratch.pdb
+C:\Users\jervi\RiderProjects\JwtFromScratch\JwtFromScratch\obj\Debug\net10.0\JwtFromScratch.genruntimeconfig.cache
+C:\Users\jervi\RiderProjects\JwtFromScratch\JwtFromScratch\obj\Debug\net10.0\ref\JwtFromScratch.dll
